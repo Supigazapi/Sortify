@@ -20,3 +20,18 @@ li.top { font-weight: 600; }
 .pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
 footer { margin-top: 28px; color: var(--muted); font-size: .85rem; line-height: 1.5; }
 #status.unsure { color: #a15c00; }
+.tabs { display:flex; gap:6px; margin-bottom: 14px; background:#e7ece7; padding:4px; border-radius: 12px; }
+.tab { flex:1; border:0; background:transparent; padding:10px; border-radius:9px; font:inherit; font-weight:600; color:var(--muted); cursor:pointer; }
+.tab.active { background:var(--card); color:var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.camera { position:relative; width:100%; aspect-ratio: 4 / 3; background:#1d2b24; border-radius:16px; overflow:hidden; }
+.camera video { width:100%; height:100%; object-fit:cover; display:block; }
+.guide { position:absolute; border:3px solid rgba(255,255,255,.9); border-radius:12px; box-shadow: 0 0 0 9999px rgba(0,0,0,.35); pointer-events:none; }
+.guide[hidden] { display:none; }
+.guide span { position:absolute; top:6px; left:0; right:0; text-align:center; color:#fff; font-size:.85rem; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.camera-placeholder { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#c9d6ce; }
+.camera-placeholder[hidden] { display:none; }
+.camera-controls { display:flex; align-items:center; gap:10px; margin-top:12px; }
+.camera-controls button { border:1px solid var(--line); background:var(--card); padding:10px 16px; border-radius:10px; font:inherit; font-weight:600; cursor:pointer; }
+.camera-controls button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+.camera-controls button[hidden] { display:none; }
+.fps { margin-left:auto; color:var(--muted); font-size:.85rem; font-variant-numeric: tabular-nums; }

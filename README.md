@@ -13,9 +13,9 @@ free on Vercel.
 | **Test accuracy** | **91.0%** (macro F1 0.887) on 379 held-out images |
 | **Experiments** | 1 baseline + 5 experiments, all trained and evaluated in this repo |
 | **Framework** | TensorFlow / Keras, exported to ONNX for the web |
-| **Web demo** | Static site (`web/`) using onnxruntime-web — no server needed |
+| **Web demo** | [sortify-xi-two.vercel.app](https://sortify-xi-two.vercel.app): photo upload + real-time camera mode, runs in the browser with onnxruntime-web |
 
-![Web demo](docs/demo_screenshot.png)
+![Live camera mode](docs/demo_camera_screenshot.png)
 
 ---
 
@@ -272,10 +272,22 @@ Create a new notebook, set *Runtime → Change runtime type → GPU*, then run:
 ```
 
 ### Web demo
-The demo in `web/` is a plain static site: the browser downloads the ~9 MB
-ONNX model once and classifies images locally with
-[onnxruntime-web](https://onnxruntime.ai/docs/tutorials/web/). No image ever
-leaves the device.
+Live at **https://sortify-xi-two.vercel.app**. The demo in `web/` is a plain
+static site: the browser downloads the ~9 MB ONNX model once and classifies
+images locally with [onnxruntime-web](https://onnxruntime.ai/docs/tutorials/web/).
+No image or video ever leaves the device.
+
+It has two modes:
+- **Upload photo:** click, drag-and-drop or paste an image.
+- **Live camera:** real-time classification of the camera feed (rear camera on
+  phones). Only the region inside the on-screen 4:3 guide box is classified,
+  matching the 4:3 TrashNet photos. The model runs at most every 150 ms, and the
+  probabilities are smoothed with an exponential moving average over frames so
+  the label doesn't flicker. Inference time per frame is shown on screen
+  (about 50 ms on a laptop CPU in Chrome).
+
+In both modes, predictions below 60% confidence are shown as "Not sure".
+The camera needs HTTPS (Vercel provides it) or `localhost`.
 
 Run it locally:
 ```bash
