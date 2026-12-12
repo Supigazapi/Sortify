@@ -1,0 +1,9 @@
+tensorflow>=2.18
+scikit-learn>=1.5
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.0
+# only needed for exporting the web demo model
+tf2onnx>=1.16
+onnx>=1.16
+onnxruntime>=1.18

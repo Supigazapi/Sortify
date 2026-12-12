@@ -1,0 +1,19 @@
+{
+  "experiment": "baseline_cnn",
+  "test_accuracy": 0.5382585751978892,
+  "macro_precision": 0.5765134700342345,
+  "macro_recall": 0.5679259508563604,
+  "macro_f1": 0.5061084471252649,
+  "per_class_f1": {
+    "cardboard": 0.7,
+    "glass": 0.4482758620689655,
+    "metal": 0.25316455696202533,
+    "paper": 0.6708074534161491,
+    "plastic": 0.6857142857142857,
+    "trash": 0.2786885245901639
+  },
+  "num_test_images": 379,
+  "inference_ms_per_image_cpu": 27.5,
+  "model_size_mb": 11.9,
+  "total_params": 982246
+}

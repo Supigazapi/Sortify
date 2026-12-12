@@ -1,0 +1,21 @@
+{
+  "experiment": "e5_efficientnetb0",
+  "arch": "efficientnetb0",
+  "head_epochs": 10,
+  "head_lr": 0.001,
+  "fine_tune_epochs": 20,
+  "fine_tune_lr": 1e-05,
+  "unfreeze_frac": 0.35,
+  "augment": true,
+  "dropout": 0.3,
+  "description": "EfficientNetB0 pretrained + fine-tuning top 35% (lr 1e-5)",
+  "variable": "Architecture (vs. E2)",
+  "epochs_run": 30,
+  "stage1_epochs": 10,
+  "best_epoch": 27,
+  "best_val_accuracy": 0.9287598729133606,
+  "train_time_seconds": 1018.4,
+  "total_params": 4057257,
+  "hardware": "CPU, 4 vCPU (no GPU)",
+  "tensorflow_version": "2.22.0"
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "e2_finetune",
+  "test_accuracy": 0.8786279683377308,
+  "macro_precision": 0.857868356601776,
+  "macro_recall": 0.8384135038575052,
+  "macro_f1": 0.8451828304041663,
+  "per_class_f1": {
+    "cardboard": 0.957983193277311,
+    "glass": 0.8611111111111112,
+    "metal": 0.896,
+    "paper": 0.9152542372881356,
+    "plastic": 0.8461538461538461,
+    "trash": 0.5945945945945946
+  },
+  "num_test_images": 379,
+  "inference_ms_per_image_cpu": 144.1,
+  "model_size_mb": 24.7,
+  "total_params": 2265670
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "e4_finetune_lr1e-4",
+  "arch": "mobilenetv2",
+  "head_epochs": 10,
+  "head_lr": 0.001,
+  "fine_tune_epochs": 20,
+  "fine_tune_lr": 0.0001,
+  "unfreeze_frac": 0.35,
+  "augment": true,
+  "dropout": 0.3,
+  "description": "Same as E2 but fine-tuning lr 1e-4",
+  "variable": "Learning rate (vs. E2)",
+  "epochs_run": 28,
+  "stage1_epochs": 10,
+  "best_epoch": 22,
+  "best_val_accuracy": 0.9287598729133606,
+  "train_time_seconds": 722.3,
+  "total_params": 2265670,
+  "hardware": "CPU, 4 vCPU (no GPU)",
+  "tensorflow_version": "2.22.0"
+}

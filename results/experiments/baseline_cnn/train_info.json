@@ -1,0 +1,22 @@
+{
+  "experiment": "baseline_cnn",
+  "description": "Baseline: small CNN trained from scratch",
+  "variable": "-",
+  "arch": "simple_cnn",
+  "head_epochs": 40,
+  "head_lr": 0.001,
+  "fine_tune_epochs": 0,
+  "fine_tune_lr": null,
+  "unfreeze_frac": 0.0,
+  "augment": true,
+  "dropout": 0.4,
+  "patience": 10,
+  "epochs_run": 21,
+  "stage1_epochs": 21,
+  "best_epoch": 21,
+  "best_val_accuracy": 0.5356200337409973,
+  "train_time_seconds": 1273.7,
+  "total_params": 982246,
+  "hardware": "CPU, 4 vCPU (no GPU)",
+  "tensorflow_version": "2.22.0"
+}

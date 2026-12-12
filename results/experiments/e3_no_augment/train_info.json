@@ -1,0 +1,21 @@
+{
+  "experiment": "e3_no_augment",
+  "arch": "mobilenetv2",
+  "head_epochs": 10,
+  "head_lr": 0.001,
+  "fine_tune_epochs": 20,
+  "fine_tune_lr": 1e-05,
+  "unfreeze_frac": 0.35,
+  "augment": false,
+  "dropout": 0.3,
+  "description": "Same as E2 but without data augmentation",
+  "variable": "Data augmentation (vs. E2)",
+  "epochs_run": 22,
+  "stage1_epochs": 10,
+  "best_epoch": 20,
+  "best_val_accuracy": 0.8997361660003662,
+  "train_time_seconds": 385.2,
+  "total_params": 2265670,
+  "hardware": "CPU, 4 vCPU (no GPU)",
+  "tensorflow_version": "2.22.0"
+}

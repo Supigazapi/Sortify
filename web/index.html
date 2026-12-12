@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sortify · Trash Classifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Sortify</h1>
+      <p class="tagline">Snap or upload a photo of a piece of trash and a deep learning model tells you what it is.</p>
+    </header>
+
+    <label id="drop" class="drop" for="file">
+      <input id="file" type="file" accept="image/*" capture="environment" hidden />
+      <img id="preview" alt="" hidden />
+      <span id="drop-text">Click, drop or paste an image here</span>
+    </label>
+
+    <section id="result" aria-live="polite">
+      <p id="status">Loading model…</p>
+      <ul id="bars"></ul>
+    </section>
+
+    <footer>
+      <p>MobileNetV2 fine-tuned on the TrashNet dataset · runs fully in your browser, no image is uploaded.</p>
+      <p>Classes: cardboard, glass, metal, paper, plastic, trash.</p>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

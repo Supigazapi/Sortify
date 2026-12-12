@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# extracted images are regenerated from data/dataset-resized.zip by prepare_data.py
+data/images/
+.vercel
+# per-experiment model files are large; only models/sortify.keras (the deployed model) is committed
+results/experiments/*/model.keras

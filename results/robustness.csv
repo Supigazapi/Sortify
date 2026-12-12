@@ -1,0 +1,9 @@
+condition,baseline_cnn,e1_frozen,e4_finetune_lr1e-4,e5_efficientnetb0
+clean,0.5383,0.8259,0.9103,0.8865
+dark (x0.5),0.3430,0.7863,0.8681,0.8602
+bright (+60),0.4617,0.8153,0.8892,0.8786
+blur (7x7),0.3905,0.6332,0.7520,0.7968
+gaussian noise (σ=25),0.2612,0.5409,0.5172,0.6913
+low resolution (56px),0.4433,0.6966,0.7863,0.8179
+rotated 90°,0.5409,0.8259,0.8892,0.8971
+cluttered background,0.3351,0.7045,0.7599,0.7731

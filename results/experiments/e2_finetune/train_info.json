@@ -1,0 +1,21 @@
+{
+  "experiment": "e2_finetune",
+  "arch": "mobilenetv2",
+  "head_epochs": 10,
+  "head_lr": 0.001,
+  "fine_tune_epochs": 20,
+  "fine_tune_lr": 1e-05,
+  "unfreeze_frac": 0.35,
+  "augment": true,
+  "dropout": 0.3,
+  "description": "MobileNetV2 pretrained + fine-tuning top 35% (lr 1e-5)",
+  "variable": "Fine-tuning (vs. E1)",
+  "epochs_run": 20,
+  "stage1_epochs": 10,
+  "best_epoch": 14,
+  "best_val_accuracy": 0.8759894371032715,
+  "train_time_seconds": 470.6,
+  "total_params": 2265670,
+  "hardware": "CPU, 4 vCPU (no GPU)",
+  "tensorflow_version": "2.22.0"
+}
